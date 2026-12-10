@@ -1,6 +1,8 @@
 # About Me:
 **I build AI systems that measure their own accuracy, with humans in the loop, aimed at turning them into products.**<br>
-Track: AI Automation / Applied AI Engineering. Currently finishing CS50 and studying how AI models work.<br>
+<br>
+**Track:** AI Automation / Applied AI Engineering. Currently finishing CS50 and studying how AI models work.<br>
+<br>
 Open to collaborating on AI and automation projects.<br>
 
 
