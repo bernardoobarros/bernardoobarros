@@ -1,5 +1,7 @@
 # About Me:
-I’m currently studying about AI models in general and finishing CS50! <br>I’m looking to collaborate on AI and Automation driven projects.<br>Building real world AI solutions!<br>
+**I build AI systems that measure their own accuracy, with humans in the loop, aimed at turning them into products.**<br>
+Track: AI Automation / Applied AI Engineering. Currently finishing CS50 and studying how AI models work.<br>
+Open to collaborating on AI and automation projects.<br>
 
 
 # 💻 Tech Stack:
