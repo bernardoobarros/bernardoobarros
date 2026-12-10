@@ -1,5 +1,5 @@
 # About Me:
-I’m currently studying about AI models in general and finishing CS50! <br>I’m looking to collaborate on AI and Automation driven projects.<br>I'm working on AFB, a personal agency that provides full leads pipeline automation for small business!<br>
+I’m currently studying about AI models in general and finishing CS50! <br>I’m looking to collaborate on AI and Automation driven projects.<br>Building real world AI solutions!<br>
 
 
 # 💻 Tech Stack:
